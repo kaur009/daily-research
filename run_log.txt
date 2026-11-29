@@ -255,3 +255,4 @@
 [2026-11-29 16:39:11] Processed: Poisoning Self-Evolving Security Policies in LLM Agents
 [2026-11-29 16:42:58] Processed: Reproducer Synthesis for AI-Reported Bugs in the Linux Kernel
 [2026-11-29 16:51:47] Processed: Least Restrictive Halfplane Control Barrier Functions for an Autonomous Hydrofoil Boat with Moving Obstacles
+[2026-11-29 17:01:12] Processed: When Skills Fail to Compose: Compatibility and Retention in Language Models
