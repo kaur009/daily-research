@@ -258,3 +258,4 @@
 [2026-11-29 17:01:12] Processed: When Skills Fail to Compose: Compatibility and Retention in Language Models
 [2026-11-29 17:04:53] Processed: Agent Recovery Gone Wrong: Measuring Harm Beyond Duplicate Calls
 [2026-12-03 09:40:58] Processed: Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts
+[2026-12-03 09:48:12] Processed: DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control
