@@ -260,3 +260,4 @@
 [2026-12-03 09:40:58] Processed: Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts
 [2026-12-03 09:48:12] Processed: DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control
 [2026-12-03 09:57:00] Processed: Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories
+[2026-12-06 16:44:33] Processed: Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System
