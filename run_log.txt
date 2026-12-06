@@ -262,3 +262,4 @@
 [2026-12-03 09:57:00] Processed: Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories
 [2026-12-06 16:44:33] Processed: Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System
 [2026-12-06 16:54:23] Processed: The Binary Speaks: Fine-Tuning a Vision-Language Model to Identify and Describe Malware from its Bytes
+[2026-12-06 17:00:56] Processed: Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents
