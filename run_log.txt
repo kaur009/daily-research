@@ -263,3 +263,4 @@
 [2026-12-06 16:44:33] Processed: Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System
 [2026-12-06 16:54:23] Processed: The Binary Speaks: Fine-Tuning a Vision-Language Model to Identify and Describe Malware from its Bytes
 [2026-12-06 17:00:56] Processed: Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents
+[2026-12-08 19:56:52] Processed: Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems
