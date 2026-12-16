@@ -268,3 +268,4 @@
 [2026-12-12 23:35:06] Processed: Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse
 [2026-12-15 04:18:52] Processed: $R^2$-WAM: Functional Reuse and Refinement of Historical Adaptations for WAMs
 [2026-12-16 03:22:40] Processed: Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors
+[2026-12-16 18:35:01] Processed: Geometry-Gated Selective Curation at the Edge: A Deployed Multi-Camera Pipeline for Smart Road-Infrastructure Surveys
