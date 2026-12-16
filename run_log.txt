@@ -267,3 +267,4 @@
 [2026-12-12 01:01:18] Processed: Natural Emergence of Cross-Modal Features in VLM Residual Streams
 [2026-12-12 23:35:06] Processed: Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse
 [2026-12-15 04:18:52] Processed: $R^2$-WAM: Functional Reuse and Refinement of Historical Adaptations for WAMs
+[2026-12-16 03:22:40] Processed: Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors
