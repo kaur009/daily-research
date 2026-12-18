@@ -272,3 +272,4 @@
 [2026-12-16 18:37:38] Processed: Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies
 [2026-12-16 18:45:43] Processed: SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks
 [2026-12-16 18:49:34] Processed: Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning
+[2026-12-18 14:35:24] Processed: CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion
