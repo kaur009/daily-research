@@ -276,3 +276,4 @@
 [2026-12-21 17:27:20] Processed: Inspectable Control for Structure-Preserving Software Regeneration
 [2026-12-21 17:30:02] Processed: Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?
 [2026-12-21 17:33:06] Processed: Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters
+[2026-12-21 17:39:50] Processed: Compression, Selection, and Gating: Towards Efficient Medical Image De-annotation
