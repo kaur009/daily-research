@@ -278,3 +278,4 @@
 [2026-12-21 17:33:06] Processed: Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters
 [2026-12-21 17:39:50] Processed: Compression, Selection, and Gating: Towards Efficient Medical Image De-annotation
 [2026-12-24 15:18:16] Processed: MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
+[2026-12-24 15:25:05] Processed: Expert Learning and Aggregation for ECG Classification: Accurate Without Pre-training
