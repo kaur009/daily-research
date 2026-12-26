@@ -280,3 +280,4 @@
 [2026-12-24 15:18:16] Processed: MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
 [2026-12-24 15:25:05] Processed: Expert Learning and Aggregation for ECG Classification: Accurate Without Pre-training
 [2026-12-24 15:29:55] Processed: The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer
+[2026-12-26 14:36:56] Processed: SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models
